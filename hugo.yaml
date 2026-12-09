@@ -1,0 +1,148 @@
+baseURL: "https://vanpariyar.in/swaminarayan-kirtan/"
+title: "Swaminarayan Kirtan"
+theme: hextra
+
+enableRobotsTXT: true
+enableGitInfo: false
+enableEmoji: true
+
+defaultContentLanguage: gj
+defaultContentLanguageInSubdir: false
+
+outputs:
+  home: [html]
+  page: [html]
+  section: [html, rss]
+
+services:
+  googleAnalytics:
+    ID: "UA-165932508-1"
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+
+module:
+  hugoVersion:
+    extended: true
+    min: "0.171.2"
+  mounts:
+    - source: assets
+      target: assets
+    - source: static
+      target: static
+    - source: node_modules/flexsearch/dist
+      target: assets/js/vendor/flexsearch
+
+languages:
+  gj:
+    label: ગુજરાતી
+    locale: gu-IN
+    contentDir: content/gj
+    weight: 1
+    title: સ્વામિનારાયણ કીર્તન
+    params:
+      navbar:
+        displayTitle: true
+        displayLogo: false
+    menu:
+      main:
+        - name: હજારી કીર્તનાવલિ
+          pageRef: /hajari-kirtanavali
+          weight: 10
+        - name: કીર્તન સંગ્રહ
+          pageRef: /kirtans
+          weight: 20
+        - name: Search
+          weight: 40
+          params:
+            type: search
+        - name: Language
+          weight: 50
+          params:
+            type: language-switch
+            label: true
+        - name: Theme
+          weight: 60
+          params:
+            type: theme-toggle
+        - name: GitHub
+          url: "https://github.com/vanpariyar/swaminarayan-kirtan"
+          weight: 70
+          params:
+            icon: github
+
+  en:
+    label: English
+    locale: en-US
+    contentDir: content/en
+    weight: 2
+    title: Swaminarayan Kirtan
+    params:
+      navbar:
+        displayTitle: true
+        displayLogo: false
+    menu:
+      main:
+        - name: Hajari Kirtanavali
+          pageRef: /hajari-kirtanavali
+          weight: 10
+        - name: Kirtans
+          pageRef: /kirtans
+          weight: 20
+        - name: Search
+          weight: 40
+          params:
+            type: search
+        - name: Language
+          weight: 50
+          params:
+            type: language-switch
+            label: true
+        - name: Theme
+          weight: 60
+          params:
+            type: theme-toggle
+        - name: GitHub
+          url: "https://github.com/vanpariyar/swaminarayan-kirtan"
+          weight: 70
+          params:
+            icon: github
+
+params:
+  description: "Digital collection of Swaminarayan Kirtans — Hajari Kirtanavali and devotional pads by Nand Santos in Gujarati and Romanized (IAST) English transliteration."
+  googleAdsense: "ca-pub-5659963957549282"
+  googleAdSlot: "XXXXXXXXXX"
+
+  navbar:
+    displayTitle: true
+    displayLogo: false
+
+  page:
+    width: normal
+    displayPagination: true
+
+  theme:
+    default: system
+    displayToggle: true
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
+      base: local
+      js: "js/vendor/flexsearch/flexsearch.bundle.min.js"
+      maxPageResults: 25
+      maxSectionResults: 10
+
+  footer:
+    displayCopyright: true
+    displayPoweredBy: true
+
+  editURL:
+    enable: false

@@ -1,0 +1,74 @@
+/* Comfortable reading typography for Gujarati and IAST diacritic scripture verses */
+.content {
+  line-height: 1.85;
+}
+
+.content p {
+  margin-bottom: 1rem;
+}
+
+/* Book scope selector bar inside search modal and trigger label truncation */
+.hextra-search-trigger-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hextra-search-scope-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(0, 0, 0, 0.02);
+  font-size: 0.75rem;
+}
+
+html.dark .hextra-search-scope-bar {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.hextra-search-scope-label {
+  color: #6b7280;
+  font-weight: 500;
+  margin-right: 0.25rem;
+}
+
+html.dark .hextra-search-scope-label {
+  color: #9ca3af;
+}
+
+.hextra-search-scope-btn {
+  padding: 0.2rem 0.625rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: transparent;
+  color: #4b5563;
+  cursor: pointer;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+html.dark .hextra-search-scope-btn {
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #d1d5db;
+}
+
+.hextra-search-scope-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+html.dark .hextra-search-scope-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.hextra-search-scope-btn[aria-checked="true"] {
+  background: var(--color-primary-600, #2563eb);
+  border-color: var(--color-primary-600, #2563eb);
+  color: #fff;
+  font-weight: 600;
+}
+

@@ -1,0 +1,32 @@
+{
+  "name": "swaminarayan-kirtan",
+  "description": "Digital library of Swaminarayan Kirtans powered by Hugo and Hextra",
+  "version": "1.0.0",
+  "repository": "https://github.com/vanpariyar/swaminarayan-kirtan",
+  "license": "MIT",
+  "scripts": {
+    "prestart": "npm run clean",
+    "start": "hugo server --bind=0.0.0.0 --disableFastRender",
+    "prebuild": "npm run clean",
+    "build": "hugo --gc --minify",
+    "build:preview": "npm run build -D -F",
+    "clean": "shx rm -rf public resources",
+    "lint": "npm run -s lint:scripts && npm run -s lint:styles && npm run -s lint:markdown",
+    "lint:scripts": "eslint assets/js",
+    "lint:styles": "stylelint \"assets/css/**/*.css\"",
+    "lint:markdown": "markdownlint-cli2 \"*.md\" \"content/**/*.md\"",
+    "lint:markdown-fix": "markdownlint-cli2-fix \"*.md\" \"content/**/*.md\"",
+    "server": "hugo server",
+    "test": "npm run -s lint",
+    "check": "hugo version"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "flexsearch": "^0.8.212",
+    "hugo-extended": "^0.171.2",
+    "markdownlint-cli2": "^0.4.0",
+    "shx": "^0.3.4",
+    "stylelint": "^17.11.0",
+    "stylelint-config-standard-scss": "^17.0.0"
+  }
+}

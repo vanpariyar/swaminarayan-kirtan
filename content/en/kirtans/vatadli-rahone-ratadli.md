@@ -1,0 +1,20 @@
+---
+title: "Vātaḍalī rahone rātaḍalī"
+linkTitle: "11. Vātaḍalī rahone rātaḍalī"
+description: "Brahmānand Svāmī"
+weight: 11
+---
+
+Vātaḍalī rahone rātaḍalī, vālā pūchuṁ ek vātaḍalī...ṭek.  
+Pītāmbar sāṭe mārā prītam, sāḍī lāvyā navī bhātaḍalī...vālā. 1  
+Moraḍalī laīne manamohan, dīdhuṁ velaṇ koṇe dātaḍalī...vālā. 2  
+Jene gher rajanī tame jāgyā, koṇ hatī tenī jātaḍalī...vālā. 3  
+Brahmānand kare saṁśay thayo nahīṁ, dhanya che tamārī chātaḍalī...vālā. 4
+
+## Utpatti
+
+Śrījī Mahārāj ek vakhat rīsāīne gaḍhapurathī cālī nīkaḷyā. mahārājanā viyogathī sant haribhakto atiduḥkhī thayā. brahmānandasvāmī ane surākhācar mahārājane khoḷavā nīkaḷyā. ’līmalī(kānetar)’ nāme gāmamāṁ śādul ane sagarām vāgharī haribhakta hatā. tene gher jaī śrījīe kahyuṁ. ‘mane santāḍo. mane laī jāvā ek sādhu ane ek kāṭhī mārī pāchaḷ āve che.’ sagarām kahe. ‘tamane kyāṁ santāḍuṁ?’ mārā gharamāṁ peṭī–paṭāro kāṁī nathī. mārā bhāī śādulanā gharamāṁ koṭhī che. tyāṁ jāv.’ Śrījī Mahārāj to vaṇḍī ṭhekīne śādulanāṁ gharamāṁ jyāṁ jāy che tyāṁ ek mojaḍī paḍī gaī. sagarām kahe, ‘bījī mojaḍī āpo nahīntar chatā karīś’ guh nāvike kahyuṁ‘tu ‘pag dhovā do pachī ja vahāṇamāṁ besāḍuṁ.’ sagarāme paṇ evuṁ ja karyu. Mahārāj to tarat bījī mojaḍī phagāvīne śādulanā gharamāṁ koṭhīmāṁ santāī gayā. tyāṁ brahmānandasvāmī ane surākhācar āvyā. sagarāmane kahe, ‘tāre gher Śrījī Mahārāj āvyānā samācār che. kyāṁ Mahārāj che ? batāv’ sagarām kahe ‘mārā gharamāṁ nathī, joī juo.’ gharamāṁ joyuṁ paṇ mahārājane na dekhyā. pachī banne śādulane tyāṁ āvyā. tyāṁ paṇ na dekhyā. Svāmī ane surākhācar to bahu catur. te chetaryā chetarāy evā nahīṁ. brahmānandasvāmī kahe, ‘śādul ! mahārājanā sparśavāḷā pavananī sugandh āve che. tuṁ māne ke na māne. paṇ Mahārāj ahīṁ ja che.’ em kahīne phaḷiyāmāṁ khāṭalā upar beṭhā. Śrījī Mahārāj to koṭhīmāṁ akaḷāṇā. tethī vicāre che,‘have śuṁ karavuṁ?’ pachī koṭhīmāṁ strīnā kapaḍāṁ paḍyāṁ hatāṁ e kapaḍāṁ mahārāje paherī līdhāṁ ane koṭhīmānthī mohinī svarūp laīne bahār nīkaḷyā. gharamāṁ sagarām ane śādulanā patnīo beṭhāṁ hatāṁ. te banne vacce Mahārāj besī gayā. banne bhāīo kahe,’ have amāre khaḍ nīndavā māṭe dāḍīye jāvuṁ che.’ em kahī pacheḍīmāṁ dātaraḍī vīṇṭīne māthe mūkīne cālavā taiyār thayāṁ. tyāre Mahārāj kahe, mārey dāḍiye āvavuṁ che. mane dātaraḍī ane pacheḍī āpo.’ śādulanāṁ patnīe dātaraḍī ane velaṇ ek pacheḍīmāṁ vīṇṭīne āpyuṁ. Mahārāj mohinī rūp dhārīne banne bāīo vacce māthe pacheḍīno vīṇṭo mūkīne nīkaḷyā. turat brahmānandasvāmī ane surākhācar sagarāmane pūche che ke, ‘chellāṁ ane pahelāṁ bāīo to tamārā bey bhāīonā gharanāṁ che. paṇ vacaluṁ konā gharanuṁ ?’ eṭale śādul kahe, ‘eno koī dhaṇī ja nathī.’ ā sāmbhaḷī anant brahmāṇḍano dhaṇī moḍhā uparathī ghūmmaṭo khaseḍī hasavā lāgyā. mumukṣunā mokṣārthe māṇḍelī mahārājanī ā mānuṣīlīlāne nihāḷī alaulikabhāve śīghrakavi Brahmānand svāmīnā mukhamānthī ānandamiśrit śṛṅgārātmak prastut śabdo sarī paḍyā.
+
+## Bhāvārtha
+
+Māre tamane ek vāt pūchavī che ke tamārī moralī laīne tamane dātaraḍī ane velaṇ koṇe āpyuṁ ane tame śā māṭe līdhuṁ ? II1II he prītamajī ! pītāmbarane badale ā navī navabhātī sāḍī kyānthī lāvyā ? bhūtakāḷamāṁ devone amṛt āpavā tame mohinī svarūp dhāraṇ kareluṁ. he prabhu ! āje paṇ e mohinīnā svarūpano ābehūb veś bhajavī bhūtakāḷanā saṁsmaraṇonī yād amone tājī karāvī. amārā paṇ dhanyabhāgya che ke āje laukik darśan karāvī amārā niḥsaṁśayapaṇānā niścayanī parīkṣā karī. II2II prabhu āp jenī ghare rāt rahyā enī kaī jñāti hatī ? eno āpane leś mātra paṇ vicār na thayo ? asat śūdranī ghare rāt rahevā chatāṁ āpane koī jātano saṁśay na thayo. māṭe tamārī chātīne koṭi dhanyavād. II3-4II rahasyaḥ- Padano ḍhāḷ āmato paramparāgat lokaḍhāḷ gaṇāy che. chatāṁ geyatānī dṛṣṭie ākarṣak che. svānubhavanā raṇakā sāthe rajū karel prasaṅg sāmbhaḷanāranā cittamāṁ tarat ṭhasī jāy che. kavinī vāṇī ૠju ane saraḷ che. antaranī sahaj ūlaṭ rajū karatāṁ-Karatāṁ temāṁ vedhakatā āvī che. ā kīrtan vākprasāade paṇ punaḥ punaḥ smaraṇīy che. kāraṇ ke pragaṭasvarūpanā śṛṅgārātmak caritromāṁ paṇ alaukik divyabhāv prastut karatuṁ ā kīrtan nitya gāvālāyak che. padano ḍhāḷ Brahmānand kāvyamāṁ ‘paraj’ lakhyo che. te paṇ yogya ja che. ane tāl dīpacandī che. 🙏
