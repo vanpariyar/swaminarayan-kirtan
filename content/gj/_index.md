@@ -23,12 +23,12 @@ layout: hextra-home
 
 <div class="hx:flex hx:flex-wrap hx:gap-3">
   {{< hextra/hero-button text="હજારી કીર્તનાવલિ વાંચો" link="hajari-kirtanavali" >}}
-  {{< hextra/hero-button text="કીર્તન સંગ્રહ" link="kirtans" >}}
+  {{< hextra/hero-button text="કીર્તન સંગ્રહ" link="kirtan" >}}
   {{< hextra/hero-button text="English Transliteration" link="en/hajari-kirtanavali" >}}
 </div>
 {{< /hextra/hero-container >}}
 
 {{< cards >}}
   {{< card link="hajari-kirtanavali" title="હજારી કીર્તનાવલિ (૨,૪૬૯ પદ)" subtitle="નંદ સંતો રચિત ૨૦ વિભાગો — ગુજરાતી અને અંગ્રેજી (IAST) લિપ્યંતરણ તથા ત્વરિત શોધ સાથે." icon="book-open" >}}
-  {{< card link="kirtans" title="કીર્તન સંગ્રહ (૨૩ કીર્તનો)" subtitle="પ્રેમાનંદ સ્વામી, બ્રહ્માનંદ સ્વામી, મુક્તાનંદ સ્વામી આદિ સંતોનાં કીર્તનો — ઉત્પત્તિ, ભાવાર્થ અને વિવેચન સહિત." icon="sparkles" >}}
+  {{< card link="kirtan" title="કીર્તન સંગ્રહ (૨૩ કીર્તનો)" subtitle="પ્રેમાનંદ સ્વામી, બ્રહ્માનંદ સ્વામી, મુક્તાનંદ સ્વામી આદિ સંતોનાં કીર્તનો — ઉત્પત્તિ, ભાવાર્થ અને વિવેચન સહિત." icon="sparkles" >}}
 {{< /cards >}}

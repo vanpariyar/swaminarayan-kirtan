@@ -23,7 +23,7 @@ layout: hextra-home
 
 <div class="hx:flex hx:flex-wrap hx:gap-3">
   {{< hextra/hero-button text="Read Hajari Kirtanavali" link="hajari-kirtanavali" >}}
-  {{< hextra/hero-button text="Browse Kirtans" link="kirtans" >}}
+  {{< hextra/hero-button text="Browse Kirtans" link="kirtan" >}}
 </div>
 {{< /hextra/hero-container >}}
 

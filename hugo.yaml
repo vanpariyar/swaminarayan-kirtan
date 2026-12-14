@@ -54,7 +54,7 @@ languages:
           pageRef: /hajari-kirtanavali
           weight: 10
         - name: કીર્તન સંગ્રહ
-          pageRef: /kirtans
+          pageRef: /kirtan
           weight: 20
         - name: Search
           weight: 40
@@ -91,7 +91,7 @@ languages:
           pageRef: /hajari-kirtanavali
           weight: 10
         - name: Kirtans
-          pageRef: /kirtans
+          pageRef: /kirtan
           weight: 20
         - name: Search
           weight: 40
