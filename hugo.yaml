@@ -16,7 +16,7 @@ outputs:
 
 services:
   googleAnalytics:
-    ID: "UA-165932508-1"
+    ID: "G-T7YMQ8HWGV"
 
 markup:
   highlight:
